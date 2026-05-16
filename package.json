@@ -1,0 +1,38 @@
+{
+  "name": "ccd-session-repair",
+  "version": "1.0.0",
+  "description": "Rebuild Claude Code Desktop session index from existing transcript files. Just run it, no configuration needed.",
+  "license": "MIT",
+  "author": "",
+  "keywords": [
+    "claude-code",
+    "claude-code-desktop",
+    "ccd",
+    "session",
+    "repair",
+    "recovery",
+    "restore",
+    "sync",
+    "sidebar",
+    "metadata",
+    "transcript",
+    "index",
+    "cli"
+  ],
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
+  "bin": {
+    "ccd-session-repair": "./index.js"
+  },
+  "main": "index.js",
+  "files": [
+    "index.js",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "preferGlobal": false
+}
